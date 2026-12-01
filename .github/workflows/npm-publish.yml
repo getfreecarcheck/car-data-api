@@ -1,0 +1,71 @@
+# npm releases through trusted publishing (GitHub Actions OIDC): no npm token is stored anywhere.
+# Release: bump npm/package.json, commit, then `git tag npm-v<version> && git push origin npm-v<version>`.
+# Every other run (a push touching npm/, or a manual run) is a dry run that also proves npm still
+# trusts this workflow, so a broken trust link shows long before a release needs it.
+# npm side: npmjs.com/package/getfreecarcheck/access → Trusted Publisher → GitHub Actions,
+# organisation getfreecarcheck, repository car-data-api, workflow npm-publish.yml, no environment.
+name: npm publish
+
+on:
+  push:
+    branches: [master]
+    paths: ["npm/**", ".github/workflows/npm-publish.yml"]
+    tags: ["npm-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: npm-publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: npm
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+
+      # Trusted publishing needs npm 11.5.1 or later.
+      - run: npm install -g npm@11 && npm --version
+
+      - name: npm trusts this workflow
+        run: |
+          id_token=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=npm:registry.npmjs.org" | jq -r .value)
+          name=$(node -p 'require("./package.json").name')
+          status=$(curl -sS -o exchange.json -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $id_token" \
+            "https://registry.npmjs.org/-/npm/v1/oidc/token/exchange/package/$name")
+          if [ "$status" -lt 300 ] && jq -e '.token | length > 0' exchange.json > /dev/null; then
+            echo "npm accepted this workflow's identity for $name (HTTP $status)"
+          else
+            echo "::error::npm refused the OIDC exchange for $name (HTTP $status): $(jq -r '.message // .error // empty' exchange.json)"
+            rm -f exchange.json
+            exit 1
+          fi
+          rm -f exchange.json
+
+      - name: Tag matches package.json
+        if: startsWith(github.ref, 'refs/tags/npm-v')
+        run: |
+          version=$(node -p 'require("./package.json").version')
+          [ "npm-v$version" = "$GITHUB_REF_NAME" ] || { echo "::error::tag $GITHUB_REF_NAME, package.json $version"; exit 1; }
+
+      # --force: between releases the version on master is already on npm, which a plain dry run refuses.
+      - name: Dry run
+        if: "!startsWith(github.ref, 'refs/tags/npm-v')"
+        run: npm publish --dry-run --force --access public
+
+      - name: Publish (provenance attached)
+        if: startsWith(github.ref, 'refs/tags/npm-v')
+        run: npm publish --access public --provenance
