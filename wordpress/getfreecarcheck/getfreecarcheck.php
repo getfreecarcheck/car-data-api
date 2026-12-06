@@ -56,7 +56,7 @@ function getfreecarcheck_box( $kind, $make = '', $model = '' ) {
 		(int) $w
 	);
 	if ( get_option( 'getfreecarcheck_credit', '0' ) === '1' ) {
-		$href  = 'check' === $kind ? GETFREECARCHECK_BASE . '/' : GETFREECARCHECK_BASE . '/cars/' . $make . '/' . $model;
+		$href  = 'check' === $kind ? GETFREECARCHECK_BASE . '/' : GETFREECARCHECK_BASE . '/reliability';
 		$label = 'check' === $kind ? __( 'Free car check by', 'getfreecarcheck' ) : __( 'Source:', 'getfreecarcheck' );
 		$html .= sprintf( '<p style="margin:6px 0 0;font-size:13px">%s <a href="%s">GetFreeCarCheck</a></p>', esc_html( $label ), esc_url( $href ) );
 	}
