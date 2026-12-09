@@ -7,10 +7,14 @@ import json
 import re
 import urllib.error
 import urllib.parse
+import importlib.metadata as _metadata
 import urllib.request
 from typing import Any
 
-__version__ = "1.0.1"
+try:
+    __version__ = _metadata.version("getfreecarcheck")
+except _metadata.PackageNotFoundError:  # running from a source checkout
+    __version__ = "0+source"
 BASE = "https://api.getfreecarcheck.co.uk/v1"
 __all__ = ["BASE", "GetFreeCarCheck", "ApiError"]
 
