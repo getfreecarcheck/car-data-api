@@ -1,13 +1,13 @@
 """GetFreeCarCheck API client: UK car reliability, MOT faults, mileage, recalls, CO2, ULEZ and car tax from over
-100 million DVSA MOT tests. Docs: https://getfreecarcheck.co.uk/developers/docs"""
+89 million DVSA MOT tests, each counted once. Docs: https://getfreecarcheck.co.uk/developers/docs"""
 
 from __future__ import annotations
 
+import importlib.metadata as _metadata
 import json
 import re
 import urllib.error
 import urllib.parse
-import importlib.metadata as _metadata
 import urllib.request
 from typing import Any
 
@@ -16,7 +16,7 @@ try:
 except _metadata.PackageNotFoundError:  # running from a source checkout
     __version__ = "0+source"
 BASE = "https://api.getfreecarcheck.co.uk/v1"
-__all__ = ["BASE", "GetFreeCarCheck", "ApiError"]
+__all__ = ["BASE", "ApiError", "GetFreeCarCheck"]
 
 
 class ApiError(Exception):
