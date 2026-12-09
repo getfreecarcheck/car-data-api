@@ -2,7 +2,7 @@
 
 Free UK car data for developers and AI assistants: how reliable each model is (first-time MOT fail rate against the
 average car of the same age), the faults it fails on most, typical mileage by age, safety recalls, CO2, ULEZ and car
-tax, for over 550 UK models from over 100 million DVSA MOT tests. MOT history by number plate with a free key.
+tax, for over 550 UK models from over 89 million DVSA MOT tests, each counted once. MOT history by number plate with a free key.
 
 - **Website and free key:** https://getfreecarcheck.co.uk/developers
 - **Docs, every field:** https://getfreecarcheck.co.uk/developers/docs
