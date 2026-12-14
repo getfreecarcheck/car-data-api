@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "uk.co.getfreecarcheck/car-data",
   "title": "GetFreeCarCheck: UK car reliability and MOT data",
-  "description": "UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 100m+ DVSA MOT tests.",
-  "version": "1.0.1",
-  "websiteUrl": "https://getfreecarcheck.co.uk/developers",
+  "description": "UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 89m+ DVSA MOT tests.",
+  "version": "1.0.2",
+  "websiteUrl": "https://getfreecarcheck.co.uk/mcp",
   "remotes": [
     {
       "type": "streamable-http",
