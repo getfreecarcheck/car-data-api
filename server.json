@@ -3,7 +3,7 @@
   "name": "uk.co.getfreecarcheck/car-data",
   "title": "GetFreeCarCheck: UK car reliability and MOT data",
   "description": "UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 92m+ DVSA MOT tests.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://getfreecarcheck.co.uk/mcp",
   "remotes": [
     {
@@ -12,7 +12,7 @@
       "headers": [
         {
           "name": "X-Api-Key",
-          "description": "Free GetFreeCarCheck API key (getfreecarcheck.co.uk/developers), needed only for number plate checks",
+          "description": "Optional: every tool, number plate checks included, answers with no key. Send your free GetFreeCarCheck API key (getfreecarcheck.co.uk/developers) for lookups of your own",
           "isRequired": false,
           "isSecret": true
         }

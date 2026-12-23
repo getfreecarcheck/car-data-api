@@ -2,7 +2,8 @@
 
 Free UK car data for developers and AI assistants: how reliable each model is (first-time MOT fail rate against the
 average car of the same age), the faults it fails on most, typical mileage by age, safety recalls, CO2, ULEZ and car
-tax, for over 500 UK car and van models from over 92 million DVSA MOT tests, each counted once. MOT history by number plate with a free key.
+tax, for over 500 UK car and van models from over 92 million DVSA MOT tests, each counted once. Check any car by its
+number plate in your assistant with no key, or in your own code with a free one.
 
 - **Website and free key:** https://getfreecarcheck.co.uk/developers
 - **Docs, every field:** https://getfreecarcheck.co.uk/developers/docs
@@ -20,8 +21,9 @@ tax, for over 500 UK car and van models from over 92 million DVSA MOT tests, eac
 ```
 
 Tools: `car_reliability`, `compare_cars`, `most_reliable_cars`, `mileage_check`, `car_safety_recalls`, `ulez_check`,
-`road_tax`, `check_vehicle` (number plate check: send your free key as `X-Api-Key`, or add `?key=YOUR_KEY` to the
-address), `search` and `fetch`. Every answer carries its source and a link to the full figures.
+`road_tax`, `check_vehicle` (any car by its number plate), `search` and `fetch`. No key needed: ask, and the answer
+comes back in the chat with its source and a link to the full figures. For lookups of your own, send your free key as
+`X-Api-Key`, or add `?key=YOUR_KEY` to the address.
 
 ## Use it in code
 
