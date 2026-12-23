@@ -1,5 +1,5 @@
 """GetFreeCarCheck API client: UK car reliability, MOT faults, mileage, recalls, CO2, ULEZ and car tax from over
-89 million DVSA MOT tests, each counted once. Docs: https://getfreecarcheck.co.uk/developers/docs"""
+92 million DVSA MOT tests, each counted once. Docs: https://getfreecarcheck.co.uk/developers/docs"""
 
 from __future__ import annotations
 

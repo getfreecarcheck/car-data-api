@@ -1,5 +1,5 @@
 // GetFreeCarCheck API client: UK car reliability, MOT faults, mileage, recalls, CO2, ULEZ and car tax from
-// over 89 million DVSA MOT tests. Docs: https://getfreecarcheck.co.uk/developers/docs
+// over 92 million DVSA MOT tests. Docs: https://getfreecarcheck.co.uk/developers/docs
 export const BASE = "https://api.getfreecarcheck.co.uk/v1";
 
 const slug = (s) => String(s).toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

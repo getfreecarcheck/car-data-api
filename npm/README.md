@@ -1,7 +1,7 @@
 # GetFreeCarCheck: UK car data API for JavaScript
 
-Car reliability, common MOT faults, mileage norms, safety recalls and CO2 for over 550 UK car models, from over
-89 million DVSA MOT tests, each counted once. Model data is free with no key. MOT history by number plate (every test, defects,
+Car reliability, common MOT faults, mileage norms, safety recalls and CO2 for over 500 UK car and van models, from over
+92 million DVSA MOT tests, each counted once. Model data is free with no key. MOT history by number plate (every test, defects,
 mileage record with rollback warnings, ULEZ, car tax and recalls) with a [free key](https://getfreecarcheck.co.uk/developers#key):
 500 lookups a month, no card.
 
