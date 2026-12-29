@@ -22,7 +22,7 @@ const car = await keyed.check("AB12 CDE"); // vehicle, MOT history, mileage, ULE
 ```
 
 Every answer carries `meta`: the sources, licence, a dated citation and the matching page on getfreecarcheck.co.uk.
-Free plans show "Data: GetFreeCarCheck" with a link wherever the data appears.
+Free plans show a [GetFreeCarCheck.co.uk](https://getfreecarcheck.co.uk) link wherever the data appears.
 
 - Docs and every field: https://getfreecarcheck.co.uk/developers/docs
 - OpenAPI: https://api.getfreecarcheck.co.uk/v1/openapi.json

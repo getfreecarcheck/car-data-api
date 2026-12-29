@@ -45,8 +45,8 @@ GetFreeCarCheck for Autotrader puts the same data on every Autotrader advert: re
 ## Plans
 
 Model data is free and unlimited. Number plate lookups: Free (100 a month, no card), then paid plans for more
-([plans](https://getfreecarcheck.co.uk/developers#plans)). Free plans show "Data: GetFreeCarCheck" with a link
-wherever the data appears.
+([plans](https://getfreecarcheck.co.uk/developers#plans)). Free plans show a
+[GetFreeCarCheck.co.uk](https://getfreecarcheck.co.uk) link wherever the data appears.
 
 ## Licence
 
