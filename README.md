@@ -50,5 +50,5 @@ Model data is free and unlimited. Number plate lookups: Free (100 a month, no ca
 
 ## Licence
 
-Code in this repository: MIT. Our figures: CC BY 4.0. Contains public sector information licensed under the Open
-Government Licence v3.0, from the DVSA and the VCA.
+Code in this repository: MIT. Our figures in the API: the [API terms](https://getfreecarcheck.co.uk/developers/terms).
+Contains public sector information licensed under the Open Government Licence v3.0, from the DVSA and the VCA.
