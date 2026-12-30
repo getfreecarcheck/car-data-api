@@ -12,7 +12,7 @@
       "headers": [
         {
           "name": "X-Api-Key",
-          "description": "Your free GetFreeCarCheck API key: 100 registration lookups a month and 100 model-data calls a day, by email, with no card. Get it at https://developers.getfreecarcheck.co.uk/#key. For an app that takes an address alone, add ?key=YOUR_API_KEY to the end of the address.",
+          "description": "Your free GetFreeCarCheck API key: 100 lookups a month, by email, with no card. Get it at https://developers.getfreecarcheck.co.uk/#key. For an app that takes an address alone, add ?key=YOUR_API_KEY to the end of the address.",
           "isRequired": true,
           "isSecret": true,
           "placeholder": "YOUR_API_KEY"

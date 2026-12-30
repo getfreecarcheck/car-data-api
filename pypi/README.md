@@ -4,7 +4,7 @@ Car reliability, common MOT faults, mileage norms, safety recalls and CO2 for ov
 92 million DVSA MOT tests, each counted once. Any car by its number plate too: every MOT test, defects, the mileage record
 with rollback warnings, ULEZ, car tax and recalls.
 
-**Start with a free key:** 100 registration lookups a month and 100 model-data calls a day, by email, with no card.
+**Start with a free key:** 100 lookups a month, by email, with no card.
 [Get your free key](https://developers.getfreecarcheck.co.uk/#key) and every method below is yours.
 
 ```sh
@@ -30,7 +30,7 @@ Free plans show a [GetFreeCarCheck.co.uk](https://getfreecarcheck.co.uk) link wh
 - Docs and every field: https://developers.getfreecarcheck.co.uk/docs
 - OpenAPI: https://api.getfreecarcheck.co.uk/v1/openapi.json
 - AI assistants (MCP), on the same key: https://developers.getfreecarcheck.co.uk/mcp
-- Plans: https://developers.getfreecarcheck.co.uk/pricing
+- Paid plans lift the limit: https://developers.getfreecarcheck.co.uk/pricing
 
 ## Browser extension
 GetFreeCarCheck for Autotrader puts the same data on every Autotrader advert: reliability for the model and year, the faults worth checking, mileage for its age and the car's own MOT history. Free on [Chrome](https://chromewebstore.google.com/detail/iahmdhbnekgofbjjfblhminibekopepe). More: https://getfreecarcheck.co.uk/autotrader-extension

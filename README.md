@@ -5,7 +5,7 @@ average car of the same age), the faults it fails on most, typical mileage by ag
 tax, for over 500 UK car and van models from over 92 million DVSA MOT tests, each counted once. Check any car by its
 number plate too, in your own code or right in your assistant's chat.
 
-**One free key opens all of it:** 100 registration lookups a month and 100 model-data calls a day, by email, with no card.
+**One free key opens all of it:** 100 lookups a month, by email, with no card.
 [Get your free key](https://developers.getfreecarcheck.co.uk/#key) and send it with every call.
 
 - **Free key:** https://developers.getfreecarcheck.co.uk/#key
@@ -66,8 +66,8 @@ GetFreeCarCheck for Autotrader puts the same data on every Autotrader advert: re
 
 ## Plans
 
-Start free: 100 registration lookups a month and 100 model-data calls a day, with no card. Grow into a paid plan for more
-lookups and unmetered model data ([see the plans](https://developers.getfreecarcheck.co.uk/pricing)). Free plans show a
+Start free: one key, 100 lookups a month, by email, with no card. Ready for more? Paid plans lift the limit
+([see the plans](https://developers.getfreecarcheck.co.uk/pricing)). Free plans show a
 [GetFreeCarCheck.co.uk](https://getfreecarcheck.co.uk) link wherever the data appears.
 
 ## Licence
