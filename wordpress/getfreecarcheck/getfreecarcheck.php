@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       GetFreeCarCheck Free Car Check
- * Plugin URI:        https://getfreecarcheck.co.uk/developers/widget
+ * Plugin URI:        https://developers.getfreecarcheck.co.uk/widget
  * Description:       Add a free UK car check box (MOT history, mileage, ULEZ, tax and recalls by number plate) or a car reliability card to any page, post or widget area.
  * Version:           1.0.0
  * Requires at least: 6.0
