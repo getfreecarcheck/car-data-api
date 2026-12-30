@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "uk.co.getfreecarcheck/car-data",
   "title": "GetFreeCarCheck: UK car reliability and MOT data",
-  "description": "UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 92m+ DVSA MOT tests.",
-  "version": "1.0.4",
-  "websiteUrl": "https://getfreecarcheck.co.uk/mcp",
+  "description": "Any UK car by number plate: MOT history, reliability, recalls, ULEZ and tax. Needs a free key.",
+  "version": "1.0.5",
+  "websiteUrl": "https://developers.getfreecarcheck.co.uk/mcp",
   "remotes": [
     {
       "type": "streamable-http",
@@ -12,9 +12,10 @@
       "headers": [
         {
           "name": "X-Api-Key",
-          "description": "Optional: every tool, number plate checks included, answers with no key. Send your free GetFreeCarCheck API key (getfreecarcheck.co.uk/developers) for lookups of your own",
-          "isRequired": false,
-          "isSecret": true
+          "description": "Your free GetFreeCarCheck API key: 100 registration lookups a month and 100 model-data calls a day, by email, with no card. Get it at https://developers.getfreecarcheck.co.uk/#key. For an app that takes an address alone, add ?key=YOUR_API_KEY to the end of the address.",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "YOUR_API_KEY"
         }
       ]
     }
