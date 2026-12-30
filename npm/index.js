@@ -1,11 +1,11 @@
 // GetFreeCarCheck API client: UK car reliability, MOT faults, mileage, recalls, CO2, ULEZ and car tax from
-// over 92 million DVSA MOT tests. Docs: https://getfreecarcheck.co.uk/developers/docs
+// over 92 million DVSA MOT tests. Docs: https://developers.getfreecarcheck.co.uk/docs
 export const BASE = "https://api.getfreecarcheck.co.uk/v1";
 
 const slug = (s) => String(s).toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export class GetFreeCarCheck {
-  /** @param {{ key?: string, base?: string, fetch?: typeof fetch }} [opts] key: only for number plate lookups. */
+  /** @param {{ key?: string, base?: string, fetch?: typeof fetch }} [opts] key: sent with every call; free at https://developers.getfreecarcheck.co.uk/#key */
   constructor(opts = {}) {
     this.key = opts.key;
     this.base = opts.base ?? BASE;
@@ -28,12 +28,12 @@ export class GetFreeCarCheck {
   emissions(make, model) { return this.get(`/emissions/${slug(make)}/${slug(model)}`); }
   rankings() { return this.get("/rankings"); }
   national() { return this.get("/national"); }
-  /** Needs a key. part: "" (vehicle), "mot", "mileage" or "check" (everything). */
+  /** part: "" (vehicle), "mot", "mileage" or "check" (everything). */
   vehicle(reg, part = "") { return this.get(`/vehicles/${encodeURIComponent(String(reg).replace(/\s+/g, "").toUpperCase())}${part ? `/${part}` : ""}`); }
   check(reg) { return this.vehicle(reg, "check"); }
-  /** Needs a key. { firstRegistered: "YYYY-MM-DD", fuel, co2?, engineCc?, listPrice? } */
+  /** { firstRegistered: "YYYY-MM-DD", fuel, co2?, engineCc?, listPrice? } */
   tax(input) { return this.get("/tax/ved", input); }
-  /** Needs a key. { firstRegistered: "YYYY-MM-DD", fuel, kind? } */
+  /** { firstRegistered: "YYYY-MM-DD", fuel, kind? } */
   zones(input) { return this.get("/zones", input); }
   usage() { return this.get("/usage"); }
 }

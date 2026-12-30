@@ -1,6 +1,7 @@
 export declare const BASE: string;
 export type Answer<T = Record<string, unknown>> = { data: T; meta: { sources: unknown[]; licenceLine: string; attribution: string; page: string; citation: string; [k: string]: unknown } };
 export declare class GetFreeCarCheck {
+  /** key: sent with every call; free at https://developers.getfreecarcheck.co.uk/#key */
   constructor(opts?: { key?: string; base?: string; fetch?: typeof fetch });
   get(path: string, query?: Record<string, string | number | null | undefined>): Promise<Answer>;
   models(): Promise<Answer>;

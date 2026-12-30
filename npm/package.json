@@ -1,7 +1,7 @@
 {
   "name": "getfreecarcheck",
-  "version": "1.0.5",
-  "description": "UK car data API client: car reliability, MOT history and common faults, mileage, recalls, CO2, ULEZ and car tax from over 92 million DVSA MOT tests, each counted once.",
+  "version": "1.0.6",
+  "description": "UK car data API client: car reliability, MOT history and common faults, mileage, recalls, CO2, ULEZ and car tax from over 92 million DVSA MOT tests, each counted once. Free key, no card.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
@@ -33,7 +33,7 @@
     "mileage check",
     "uk"
   ],
-  "homepage": "https://getfreecarcheck.co.uk/developers",
+  "homepage": "https://developers.getfreecarcheck.co.uk",
   "license": "MIT",
   "author": "GetFreeCarCheck <hello@getfreecarcheck.co.uk>",
   "engines": {
