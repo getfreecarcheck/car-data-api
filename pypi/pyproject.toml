@@ -1,7 +1,7 @@
 [project]
 name = "getfreecarcheck"
-version = "1.0.5"
-description = "UK car data API client: car reliability, MOT history and common faults, mileage, recalls, CO2, ULEZ and car tax from over 92 million DVSA MOT tests, each counted once."
+version = "1.0.6"
+description = "UK car data API client: car reliability, MOT history and common faults, mileage, recalls, CO2, ULEZ and car tax from over 92 million DVSA MOT tests, each counted once. Free key, no card."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
@@ -11,8 +11,8 @@ classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS In
 dependencies = []
 
 [project.urls]
-Homepage = "https://getfreecarcheck.co.uk/developers"
-Documentation = "https://getfreecarcheck.co.uk/developers/docs"
+Homepage = "https://developers.getfreecarcheck.co.uk"
+Documentation = "https://developers.getfreecarcheck.co.uk/docs"
 Repository = "https://github.com/getfreecarcheck/car-data-api"
 
 [build-system]

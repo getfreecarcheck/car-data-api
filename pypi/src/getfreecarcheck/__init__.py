@@ -1,5 +1,5 @@
 """GetFreeCarCheck API client: UK car reliability, MOT faults, mileage, recalls, CO2, ULEZ and car tax from over
-92 million DVSA MOT tests, each counted once. Docs: https://getfreecarcheck.co.uk/developers/docs"""
+92 million DVSA MOT tests, each counted once. Docs: https://developers.getfreecarcheck.co.uk/docs"""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def _slug(s: str) -> str:
 
 
 class GetFreeCarCheck:
-    """key: only for number plate lookups (free at getfreecarcheck.co.uk/developers)."""
+    """key: sent with every call; free at https://developers.getfreecarcheck.co.uk/#key"""
 
     def __init__(self, key: str | None = None, base: str = BASE, timeout: float = 20):
         self.key, self.base, self.timeout = key, base, timeout
@@ -81,7 +81,7 @@ class GetFreeCarCheck:
         return self.get("/national")
 
     def vehicle(self, reg: str, part: str = "") -> dict[str, Any]:
-        """Needs a key. part: "" (vehicle), "mot", "mileage" or "check" (everything)."""
+        """part: "" (vehicle), "mot", "mileage" or "check" (everything)."""
         r = urllib.parse.quote(re.sub(r"\s+", "", reg).upper())
         return self.get(f"/vehicles/{r}" + (f"/{part}" if part else ""))
 
